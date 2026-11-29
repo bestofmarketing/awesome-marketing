@@ -111,6 +111,7 @@ This list provided by **[Marketing Tools List](https://marketingtoolslist.com)**
   - [Moz Local](https://moz.com/products/local) - Review - Tool to manage and improve your local business listings across the web.
   - [Whitespark](https://whitespark.ca) - Review - Tools and services to help businesses rank better in local search results.
   - [Synup](https://synup.com) - Review - Comprehensive local marketing platform for managing business listings, reviews, and SEO.
+  - [Local SEO Cost Calculator](https://www.advai.cloud/local-seo-cost-calculator) - Review - Free calculator that compares a local SEO quote with published agency prices and survey averages, each with its source.
 
 ### SERP Tracking
 
