@@ -419,6 +419,7 @@ This list provided by **[Marketing Tools List](https://marketingtoolslist.com)**
   - [Canto](https://www.canto.com) - Review - User-friendly digital asset management solution for organizing and sharing visual content.
   - [Brandfolder](https://brandfolder.com) - Review - DAM software that offers a centralized location for managing and sharing brand assets securely.
   - [Adobe Experience Manager](https://business.adobe.com/products/experience-manager/assets/digital-asset-management.html) - Review - Enterprise-level DAM solution that integrates with Adobe's Creative Cloud for seamless asset management and content creation.
+  - [CreatorStock](https://creatorstock.io/) - Authentic vertical (9:16) stock video and UGC media asset platform built for modern creator marketing campaigns and digital content teams.
 
 
 ## Books
