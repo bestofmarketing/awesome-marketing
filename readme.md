@@ -330,6 +330,7 @@ This list provided by **[Marketing Tools List](https://marketingtoolslist.com)**
   - [Pipedrive](https://www.pipedrive.com) - Review - Sales-focused CRM tool designed to help sales teams manage leads and deals effectively.
   - [Microsoft Dynamics 365](https://dynamics.microsoft.com) - Review - CRM and ERP applications that integrate data, business logic, and processes.
   - [Django CRM](https://djangocrm.github.io/info) - [Review](https://djangocrm.github.io/info/features/overview) - CRM Software with Tasks management, Email marketing and many more, created for individual use by businesses of any size or freelancers and is designed to provide easy customization and quick development.
+  - [OpenLeads](https://github.com/Samyrrrrrr990/openleads) - [Review](https://samyrrrrrr990.github.io/openleads/) - Open-source CRM and lead finder that runs on your own machine: find named people with emails labeled by how they were found, then run sequences, tasks and deals from a local workspace.
 
 ### Email CRM Integration
 
