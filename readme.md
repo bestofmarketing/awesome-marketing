@@ -85,6 +85,7 @@ This list provided by **[Marketing Tools List](https://marketingtoolslist.com)**
   - [Clearscope](https://www.clearscope.io) - [Review](https://marketingtoolslist.com/clearscope) - Content optimization platform that helps improve content relevance and SEO.
   - [MarketMuse](https://www.marketmuse.com) - [Review](https://marketingtoolslist.com/market-muse) - AI-driven platform for content research and on-page SEO optimization.
   - [Rank Math](https://rankmath.com) - [Review](https://marketingtoolslist.com/rank-math) - SEO plugin for WordPress that offers SEO suggestions while you write.
+  - [Rankwise](https://tryrankwise.com) - AI SEO tool that finds the keywords your buyers search, then writes sourced articles and publishes them to your blog.
   - [Serplux](https://www.serplux.com) - [Review]([https://serplux.com/premium](https://serplux.com/premium/agent/) - All-in-one marketing toolkit for SEO, PPC, and content marketing.
   - 
 
