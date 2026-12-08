@@ -239,6 +239,7 @@ This list provided by **[Marketing Tools List](https://marketingtoolslist.com)**
   - [Heybounce](https://www.heybounce.io) - Review - Email verification service that checks if an email exists and detects disposable emails to reduce bounce rates.
   - [GlockApps](https://glockapps.com/) - Review - Tool to diagnose email deliverability problems.
   - [Mailtrap](https://mailtrap.io/) - Review - Platform used to test deliverability before sending and control results in one place.
+  - [Zestify B2B Outreach Tools](https://zestify7.online/category/b2b-outreach/) - Review - Free browser-side cold email spam word checker, DMARC/SPF generator, bounce rate calculator, and CSV lead cleaner.
 
 ## Marketing Automation
 
