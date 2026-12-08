@@ -117,6 +117,7 @@ This list provided by **[Marketing Tools List](https://marketingtoolslist.com)**
   - [SE Ranking](https://seranking.com) - [Review](https://marketingtoolslist.com/yext) - All-in-one SEO software that includes SERP tracking and competitor analysis.
   - [AccuRanker](https://www.accuranker.com) - [Review](https://marketingtoolslist.com/accu-ranker) - Fast and accurate SERP rank tracking tool for SEO professionals.
   - [Ahrefs](https://ahrefs.com/rank-tracker) - [Review](https://marketingtoolslist.com/ahrefs) - Tracks your website’s keyword rankings and monitors how they change over time.
+  - [Lanesra AI](https://lanesra.ai) - AI search visibility tracking for ChatGPT, Gemini, Google AI and Perplexity, with daily prompt tracking and competitor comparison.
   - [SEMrush Position Tracking](https://www.semrush.com/position-tracking/) - [Review](https://marketingtoolslist.com/semrush) - Tracks daily changes in rankings for any domain across multiple devices.
   - [SERPWatcher](https://mangools.com/serpwatcher) - [Review](https://marketingtoolslist.com/serpwatcher-by-mangools) - Rank tracking tool designed to monitor SEO progress and performance.
   - [Serplux](https://www.serplux.com) - [Review]([https://serplux.com/premium](https://serplux.com/premium/agent) - All-in-one marketing toolkit for SEO, PPC, and content marketing.
