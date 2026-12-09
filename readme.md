@@ -92,9 +92,10 @@ This list provided by **[Marketing Tools List](https://marketingtoolslist.com)**
 
   - [Screaming Frog](https://www.screamingfrog.co.uk/seo-spider/) - [Review](https://marketingtoolslist.com/screaming-frog-seo-spider) - Website crawler that helps improve onsite SEO by analyzing website elements.
   - [DeepCrawl](https://www.deepcrawl.com) - [Review](https://marketingtoolslist.com/lumar-formerly-deepcrawl) - Cloud-based SEO tool for website audits and technical SEO analysis.
-  - [Google PageSpeed Insights](https://developers.google.com/speed/pagespeed/insights/) - [Review](https://marketingtoolslist.com/google-pagespeed-insights) - Tool that analyzes a page’s content and provides suggestions for speeding up your site.
+  - [Google PageSpeed Insights](https://developers.google.com/speed/pagespeed/insights/) - [Review](https://marketingtoolslist.com/google-pagespeed-insights) - Tool that analyzes a pageÔÇÖs content and provides suggestions for speeding up your site.
   - [GTmetrix](https://gtmetrix.com) - [Review](https://marketingtoolslist.com/gtmetrix) - Performance analysis tool that provides insights into how well your site loads and helps identify where improvements can be made.
   - [Sitebulb](https://sitebulb.com) - [Review](https://marketingtoolslist.com/sitebulb) - Desktop-based website audit tool for technical SEO with visual representations.
+  - [llms-txt-aeo-checker](https://github.com/ectoplasma44-beep/llms-txt-aeo-checker) - Free open-source Python checker auditing robots.txt, sitemap.xml, llms.txt, the 8 major AI crawlers and JSON-LD, with a 0-100 AI-readiness score.
 
 ### Link Building
 
@@ -116,7 +117,7 @@ This list provided by **[Marketing Tools List](https://marketingtoolslist.com)**
 
   - [SE Ranking](https://seranking.com) - [Review](https://marketingtoolslist.com/yext) - All-in-one SEO software that includes SERP tracking and competitor analysis.
   - [AccuRanker](https://www.accuranker.com) - [Review](https://marketingtoolslist.com/accu-ranker) - Fast and accurate SERP rank tracking tool for SEO professionals.
-  - [Ahrefs](https://ahrefs.com/rank-tracker) - [Review](https://marketingtoolslist.com/ahrefs) - Tracks your website’s keyword rankings and monitors how they change over time.
+  - [Ahrefs](https://ahrefs.com/rank-tracker) - [Review](https://marketingtoolslist.com/ahrefs) - Tracks your websiteÔÇÖs keyword rankings and monitors how they change over time.
   - [SEMrush Position Tracking](https://www.semrush.com/position-tracking/) - [Review](https://marketingtoolslist.com/semrush) - Tracks daily changes in rankings for any domain across multiple devices.
   - [SERPWatcher](https://mangools.com/serpwatcher) - [Review](https://marketingtoolslist.com/serpwatcher-by-mangools) - Rank tracking tool designed to monitor SEO progress and performance.
   - [Serplux](https://www.serplux.com) - [Review]([https://serplux.com/premium](https://serplux.com/premium/agent) - All-in-one marketing toolkit for SEO, PPC, and content marketing.
@@ -172,10 +173,10 @@ This list provided by **[Marketing Tools List](https://marketingtoolslist.com)**
 
 ### Content Management Systems (CMS)
 
-  - [WordPress](https://wordpress.com) - The world’s most popular CMS, offering extensive plugins and themes for customization.
+  - [WordPress](https://wordpress.com) - The worldÔÇÖs most popular CMS, offering extensive plugins and themes for customization.
   - [Drupal](https://www.drupal.org) - Open-source CMS known for its robust security and scalability.
   - [Joomla](https://www.joomla.org) - Flexible and easy-to-use CMS, ideal for building websites and online applications.
-  - [HubSpot CMS](https://www.hubspot.com/products/cms) - CMS that integrates seamlessly with HubSpot’s CRM and marketing tools.
+  - [HubSpot CMS](https://www.hubspot.com/products/cms) - CMS that integrates seamlessly with HubSpotÔÇÖs CRM and marketing tools.
   - [Squarespace](https://www.squarespace.com) - All-in-one website builder offering beautifully designed templates and an easy-to-use interface.
   - [BCMS](https://thebcms.com) - BCMS is an API-based Headless CMS, that provides flexible content modeling for creative projects in Next.js, Astro, Nuxt.js, and more
 
@@ -325,7 +326,7 @@ This list provided by **[Marketing Tools List](https://marketingtoolslist.com)**
 ### CRM Software
 
   - [Salesforce](https://www.salesforce.com) - Review - Leading CRM platform offering a wide range of tools for sales, marketing, and customer service automation.
-  - [HubSpot CRM](https://www.hubspot.com/products/crm) - Review - Free CRM platform that integrates with HubSpot’s marketing, sales, and service tools.
+  - [HubSpot CRM](https://www.hubspot.com/products/crm) - Review - Free CRM platform that integrates with HubSpotÔÇÖs marketing, sales, and service tools.
   - [Zoho CRM](https://www.zoho.com/crm/) - Review - Comprehensive CRM software with a wide array of features for sales automation, analytics, and customer support.
   - [Pipedrive](https://www.pipedrive.com) - Review - Sales-focused CRM tool designed to help sales teams manage leads and deals effectively.
   - [Microsoft Dynamics 365](https://dynamics.microsoft.com) - Review - CRM and ERP applications that integrate data, business logic, and processes.
@@ -336,7 +337,7 @@ This list provided by **[Marketing Tools List](https://marketingtoolslist.com)**
   - [HubSpot](https://www.hubspot.com) - Review - All-in-one CRM platform with integrated email marketing and automation features.
   - [ActiveCampaign](https://www.activecampaign.com) - Review - CRM and email marketing platform that focuses on customer experience automation.
   - [Mailchimp](https://mailchimp.com) - Review - Marketing automation platform that offers CRM features and seamless email marketing integration.
-  - [Salesforce Email Studio](https://www.salesforce.com/products/marketing-cloud/email-marketing/) - Review - Powerful email marketing solution within Salesforce’s CRM platform.
+  - [Salesforce Email Studio](https://www.salesforce.com/products/marketing-cloud/email-marketing/) - Review - Powerful email marketing solution within SalesforceÔÇÖs CRM platform.
   - [Constant Contact](https://www.constantcontact.com) - Review - Email marketing platform with CRM functionalities designed for small businesses.
 
 ### Customer Support
@@ -444,4 +445,3 @@ This list provided by **[Marketing Tools List](https://marketingtoolslist.com)**
 - **[Awesome Lead Generation](https://github.com/dariubs/awesome-lead-generation)** - A curated list of tools, strategies, playbooks, and resources for generating, qualifying, and converting leads.
 - **Coursera Marketing Courses** - Offers courses on digital marketing, social media marketing, and more from top universities. [Visit Coursera](https://www.coursera.org/)
 - **Google Digital Garage** - Free online courses from Google on digital marketing, data and tech. [Visit Google Digital Garage](https://learndigital.withgoogle.com/digitalgarage)
-
