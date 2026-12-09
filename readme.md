@@ -390,6 +390,7 @@ This list provided by **[Marketing Tools List](https://marketingtoolslist.com)**
   - [SpyFu](https://www.spyfu.com) - Review - Competitor research tool that reveals the keywords websites are buying on Google Ads and the keywords they're ranking for in organic search.
   - [SimilarWeb](https://www.similarweb.com) - Review - Website analytics and competitive analysis platform that provides insights on traffic sources, engagement, and audience demographics.
   - [Crayon](https://www.crayon.co) - Review - Competitive intelligence platform that tracks your competitors' digital footprints to uncover strategic insights.
+  - [GetAppNiche](https://getappniche.com) - Review - App market intelligence for app developers: monthly revenue and downloads for 3.6M+ App Store and Google Play apps, plus keyword difficulty on both stores.
   - [Owler](https://www.owler.com) - Review - Business insights platform that provides real-time news, alerts, and analysis on competitors and industry trends.
   - [Kompyte](https://www.kompyte.com) - Review - Competitor tracking software that monitors competitor websites, social media, and online ads in real-time.
 
