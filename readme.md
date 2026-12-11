@@ -169,6 +169,7 @@ This list provided by **[Marketing Tools List](https://marketingtoolslist.com)**
   - [Piktochart](https://piktochart.com) - Review - Infographic maker and presentation tool to create visually appealing content.
   - [Adobe Spark](https://spark.adobe.com) - Review - Suite of design apps for creating social graphics, web pages, and videos.
   - [Tellers.AI](https://tellers.ai) - Review - Turn your scripts, articles and podcasts into videos based on your own footage.
+  - [Cutline](https://cutlinedrops.com) - Browser 1080p viral clip studio with Whisper auto-captions, embeddable Whop agency studio, and bulk TikTok/Reels/Shorts view verification.
 
 ### Content Management Systems (CMS)
 
