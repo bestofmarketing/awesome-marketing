@@ -167,6 +167,7 @@ This list provided by **[Marketing Tools List](https://marketingtoolslist.com)**
   - [Canva](https://www.canva.com) - Review - Design tool for creating professional graphics, presentations, social media posts, and more.
   - [Animoto](https://animoto.com) - Review - Video creation platform that enables you to produce professional-quality videos with ease.
   - [Piktochart](https://piktochart.com) - Review - Infographic maker and presentation tool to create visually appealing content.
+  - [Playbook Lab Hook Generator](https://viralplaybooks.com/tools/hook-generator.html) - Free no-login client-side short-video hook generator creating 10 opening lines across 5 retention frameworks for TikTok and YouTube Shorts.
   - [Adobe Spark](https://spark.adobe.com) - Review - Suite of design apps for creating social graphics, web pages, and videos.
   - [Tellers.AI](https://tellers.ai) - Review - Turn your scripts, articles and podcasts into videos based on your own footage.
 
