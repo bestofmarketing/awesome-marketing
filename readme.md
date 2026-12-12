@@ -217,6 +217,7 @@ This list provided by **[Marketing Tools List](https://marketingtoolslist.com)**
   - [Touchlead](https://touchlead.app) - Review - Marketing software with workflow automation, supporting email campaigns, social media scheduling and more.
   - [Autopilot](https://autopilothq.com) - Review - Visual marketing automation software for creating personalized customer journeys.
   - [Drip](https://www.drip.com) - Review - ECRM platform designed for building personalized email campaigns to engage customers.
+  - [MCPMails](https://mcpmails.com) - [Docs](https://mcpmails.com/docs) - Remote MCP server and x402 router combining custom-domain Stalwart email fleets with automated physical USPS direct mail (postcards, letters, bulk CSV, and EDDM drops).
 
 ### Email Analytics
 
