@@ -67,6 +67,8 @@ This list provided by **[Marketing Tools List](https://marketingtoolslist.com)**
   - [BrandMaker](https://www.brandmaker.com) - [Review](https://marketingtoolslist.com/brand-maker) - Marketing resource management solution that helps optimize the marketing mix.
   - [MarketShare](https://www.marketshare.com) - Review - Advanced analytics for evaluating marketing impact and making strategic decisions.
 
+- [Free MMM Data Template](https://marketingtriangulation.com/mmm-template) - Review - Free Excel starter for marketing mix modeling data: one row per week with revenue, channel spend, impressions and promotions, plus a data dictionary. No signup.
+
 ## SEO (Search Engine Optimization)
 
 ### Keyword Research
