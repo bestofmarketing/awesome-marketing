@@ -156,6 +156,7 @@ This list provided by **[Marketing Tools List](https://marketingtoolslist.com)**
   - [BuzzSumo](https://buzzsumo.com) - Review - Tool to find influencers in your niche by analyzing the most shared content.
   - [Upfluence](https://www.upfluence.com) - Review - Influencer marketing platform for discovering and managing influencer campaigns.
   - [AspireIQ](https://www.aspireiq.com) - Review - Influencer marketing software to help brands connect with creators.
+  - [Nolyn Influencer Campaign Report](https://www.nolyn.ai/tools/influencer-campaign-report) - Summarizes public creator posts by platform and creator, with engagement calculations and a client report.
   - [Traackr](https://www.traackr.com) - Review - Data-driven influencer marketing platform for building relationships and managing campaigns.
   - [Grin](https://www.grin.co) - Review - Influencer marketing software that helps brands manage influencer relationships at scale.
 
