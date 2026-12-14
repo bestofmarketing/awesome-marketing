@@ -181,6 +181,7 @@ This list provided by **[Marketing Tools List](https://marketingtoolslist.com)**
 
 
 ### Copywriting Tools
+- [Best IG Captions Instagram Caption Generator](https://bestigcaptions.com/instagram-caption-generator/) - Free tool to generate copy-and-paste Instagram captions by mood and topic.
 
   - [Jasper](https://www.jasper.ai) - Review - AI-powered copywriting tool for generating marketing copy, blog posts, and more.
   - [Copy.ai](https://www.copy.ai) - Review - AI writing assistant that helps generate creative and engaging copy for various purposes.
