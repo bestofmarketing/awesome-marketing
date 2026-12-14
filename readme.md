@@ -224,6 +224,7 @@ This list provided by **[Marketing Tools List](https://marketingtoolslist.com)**
   - [Mailjet](https://www.mailjet.com) - Review - Email marketing software with A/B testing, segmentation, and real-time analytics.
   - [Google Analytics for Email](https://ga-dev-tools.web.app/ga4/campaign-url-builder/) - Review - Tool to track email marketing campaigns using Google Analytics.
   - [Campaign Monitor](https://www.campaignmonitor.com) - Review - Email marketing platform with powerful analytics and segmentation tools.
+  - [Dmarcor](https://dmarcor.com) - DMARC, SPF, and DKIM monitoring with change alerts and aggregate report dashboards.
   - [HubSpot](https://www.hubspot.com) - Review - CRM platform with integrated email analytics and performance tracking features.
 
 ### Email Design
