@@ -252,6 +252,7 @@ This list provided by **[Marketing Tools List](https://marketingtoolslist.com)**
 
 ### Marketing Workflow Automation
 
+  - [wa2agent](https://wa2agent.link) - Review - Hosted WhatsApp MCP server that lets Instinct and Muse track campaign approvals in selected team chats.
   - [Zapier](https://zapier.com) - Review - Automation tool that connects your apps and automates repetitive tasks.
   - [Integromat](https://www.integromat.com) - Review - Automation platform that allows you to connect apps and automate workflows.
   - [Automate.io](https://automate.io) - Review - Simple tool for automating repetitive tasks and connecting apps.
