@@ -90,6 +90,8 @@ This list provided by **[Marketing Tools List](https://marketingtoolslist.com)**
 
 ### Technical SEO
 
+  - [Basklee Product Schema Generator & Checker](https://basklee.com/en/tools/seo-check) - Free page SEO and Product/Offer structured-data checks, plus a product JSON-LD generator; no account required.
+
   - [Screaming Frog](https://www.screamingfrog.co.uk/seo-spider/) - [Review](https://marketingtoolslist.com/screaming-frog-seo-spider) - Website crawler that helps improve onsite SEO by analyzing website elements.
   - [DeepCrawl](https://www.deepcrawl.com) - [Review](https://marketingtoolslist.com/lumar-formerly-deepcrawl) - Cloud-based SEO tool for website audits and technical SEO analysis.
   - [Google PageSpeed Insights](https://developers.google.com/speed/pagespeed/insights/) - [Review](https://marketingtoolslist.com/google-pagespeed-insights) - Tool that analyzes a page’s content and provides suggestions for speeding up your site.
