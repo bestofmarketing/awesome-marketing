@@ -111,6 +111,7 @@ This list provided by **[Marketing Tools List](https://marketingtoolslist.com)**
   - [Moz Local](https://moz.com/products/local) - Review - Tool to manage and improve your local business listings across the web.
   - [Whitespark](https://whitespark.ca) - Review - Tools and services to help businesses rank better in local search results.
   - [Synup](https://synup.com) - Review - Comprehensive local marketing platform for managing business listings, reviews, and SEO.
+  - [Cited Google review link generator](https://cited.io/tools/google-review-link) - Review - Free tool that gives a business its Google review link, a QR code and a printable card, with ask scripts that follow Google's rules.
 
 ### SERP Tracking
 
