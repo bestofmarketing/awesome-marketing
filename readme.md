@@ -182,6 +182,7 @@ This list provided by **[Marketing Tools List](https://marketingtoolslist.com)**
 
 ### Copywriting Tools
 
+  - [AI Video Ads UGC Script and Prompt Editor](https://aivideoads.app/tools/ugc-prompt-generator) - Free browser tool for drafting and editing UGC ad scripts and video prompts, with TXT export.
   - [Jasper](https://www.jasper.ai) - Review - AI-powered copywriting tool for generating marketing copy, blog posts, and more.
   - [Copy.ai](https://www.copy.ai) - Review - AI writing assistant that helps generate creative and engaging copy for various purposes.
   - [Grammarly](https://www.grammarly.com) - Review - Writing assistant that improves grammar, punctuation, clarity, and style.
