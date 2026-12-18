@@ -213,6 +213,7 @@ This list provided by **[Marketing Tools List](https://marketingtoolslist.com)**
 
   - [HubSpot](https://www.hubspot.com) - Review - All-in-one CRM platform with robust email marketing and automation tools.
   - [Klaviyo](https://www.klaviyo.com) - Review - Email and SMS marketing automation platform tailored for eCommerce businesses.
+  - [Leadsets](https://www.leadsets.ai) - Flat-priced B2B contact and company data API and remote MCP server for AI agents, with verified email status, match reasons, and checked_at dates.
   - [SendinBlue](https://www.sendinblue.com) - Review - Email marketing and automation software that includes SMS marketing and chat features.
   - [Touchlead](https://touchlead.app) - Review - Marketing software with workflow automation, supporting email campaigns, social media scheduling and more.
   - [Autopilot](https://autopilothq.com) - Review - Visual marketing automation software for creating personalized customer journeys.
