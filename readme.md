@@ -257,6 +257,7 @@ This list provided by **[Marketing Tools List](https://marketingtoolslist.com)**
   - [Automate.io](https://automate.io) - Review - Simple tool for automating repetitive tasks and connecting apps.
   - [CoSchedule](https://coschedule.com) - Review - Marketing calendar and project management software for organizing marketing activities.
   - [HubSpot](https://www.hubspot.com) - Review - CRM platform with robust marketing workflow automation capabilities.
+  - [Momentum AI (AI Managed Agents)](https://agents.needmomentum.com/ai-managed-agents/) - Managed AI agents for businesses, IT teams, and MSPs handling phones, inbox, meeting follow-through, weekly reporting, and site watch with human sign-off.
 
 ### Customer Journey Mapping
 
