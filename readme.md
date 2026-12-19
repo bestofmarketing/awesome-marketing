@@ -132,6 +132,8 @@ This list provided by **[Marketing Tools List](https://marketingtoolslist.com)**
   - [OnRanko](https://onranko.com/) - [Review](https://onranko.com/premium?agent=advanced-seo-strategy-generator) Harness AI-driven agents to supercharge your SEO, boost rankings, and maximize visibility.
 
 
+  - [Cytd](https://www.cytd.ai) - AI visibility tracking for ChatGPT, Gemini, Perplexity and Copilot, with a managed service that implements the fixes.
+
 ## Social Media Marketing
 
 ### Social Media Management
