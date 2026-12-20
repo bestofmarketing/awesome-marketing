@@ -88,6 +88,8 @@ This list provided by **[Marketing Tools List](https://marketingtoolslist.com)**
   - [Serplux](https://www.serplux.com) - [Review]([https://serplux.com/premium](https://serplux.com/premium/agent/) - All-in-one marketing toolkit for SEO, PPC, and content marketing.
   - 
 
+- [TryToolz](https://trytoolz.com/) - Free online SEO and productivity tools, including meta tag, word count, and percentage utilities, with no signup required.
+
 ### Technical SEO
 
   - [Screaming Frog](https://www.screamingfrog.co.uk/seo-spider/) - [Review](https://marketingtoolslist.com/screaming-frog-seo-spider) - Website crawler that helps improve onsite SEO by analyzing website elements.
