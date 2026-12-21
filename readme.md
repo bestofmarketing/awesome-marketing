@@ -158,7 +158,7 @@ This list provided by **[Marketing Tools List](https://marketingtoolslist.com)**
   - [AspireIQ](https://www.aspireiq.com) - Review - Influencer marketing software to help brands connect with creators.
   - [Traackr](https://www.traackr.com) - Review - Data-driven influencer marketing platform for building relationships and managing campaigns.
   - [Grin](https://www.grin.co) - Review - Influencer marketing software that helps brands manage influencer relationships at scale.
-
+* [PostEverywhere](https://posteverywhere.ai/) - Schedule and cross-post content across LinkedIn, X, Instagram, TikTok, YouTube, Threads, and Pinterest from one calendar.
 ## Content Marketing
 
 ### Content Creation
