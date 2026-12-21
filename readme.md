@@ -150,6 +150,7 @@ This list provided by **[Marketing Tools List](https://marketingtoolslist.com)**
   - [AdEspresso](https://adespresso.com) - Review - Tool to create, manage, and optimize Facebook and Instagram ad campaigns.
   - [Canva](https://www.canva.com) - Review - Design tool for creating visually engaging social media graphics and ad creatives.
   - [AdRoll](https://www.adroll.com) - Review - Platform for retargeting and prospecting across web, social, and email channels.
+  - [Maestro B2B Ad Library](https://maestrogtm.com/b2b-ad-library/) - Review - Search LinkedIn and Meta ads by company, offer, format and run length.
 
 ### Influencer Marketing
 
