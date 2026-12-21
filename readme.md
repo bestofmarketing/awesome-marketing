@@ -153,6 +153,7 @@ This list provided by **[Marketing Tools List](https://marketingtoolslist.com)**
 
 ### Influencer Marketing
 
+  - [B2B Influencers](https://b2binfluencer.marketing/) - Review - Search B2B creators by topic and see which brands sponsor their work.
   - [BuzzSumo](https://buzzsumo.com) - Review - Tool to find influencers in your niche by analyzing the most shared content.
   - [Upfluence](https://www.upfluence.com) - Review - Influencer marketing platform for discovering and managing influencer campaigns.
   - [AspireIQ](https://www.aspireiq.com) - Review - Influencer marketing software to help brands connect with creators.
