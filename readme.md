@@ -377,6 +377,8 @@ This list provided by **[Marketing Tools List](https://marketingtoolslist.com)**
 
 ## Market Research and Competitor Analysis
 
+  - [Complaint Radar](https://mytab0r.github.io/complaint-radar/) - Pain themes ranked from 2,155 one- and two-star App Store reviews for 3 app niches (23 apps, 28 themes). Free HTML/PDF samples, full report $29.
+
 ### Market Research Tools
 
   - [SurveyMonkey](https://www.surveymonkey.com) - Review - Leading online survey platform for creating, distributing, and analyzing surveys.
