@@ -239,6 +239,7 @@ This list provided by **[Marketing Tools List](https://marketingtoolslist.com)**
   - [Heybounce](https://www.heybounce.io) - Review - Email verification service that checks if an email exists and detects disposable emails to reduce bounce rates.
   - [GlockApps](https://glockapps.com/) - Review - Tool to diagnose email deliverability problems.
   - [Mailtrap](https://mailtrap.io/) - Review - Platform used to test deliverability before sending and control results in one place.
+  - [Outbound Index Deliverability Checker](https://www.theoutboundindex.com/guides/email-deliverability-checker) - Review - Free browser-side SPF, DMARC, DKIM, and BIMI DNS checker grading domains against 2026 Google, Yahoo, and Microsoft bulk-sender requirements.
 
 ## Marketing Automation
 
