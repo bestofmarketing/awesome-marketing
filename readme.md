@@ -80,6 +80,7 @@ This list provided by **[Marketing Tools List](https://marketingtoolslist.com)**
     
 ### On-Page SEO
 
+  - [CheckDomainRating.com](https://checkdomainrating.com) - Independent 0 to 100 rating for any domain with a free web tool, REST API (25 free requests per UTC day, up to 100 domains each), browser extensions, and hosted MCP server.
   - [Yoast SEO](https://yoast.com) - [Review](https://marketingtoolslist.com/yoast-seo) - WordPress plugin for optimizing on-page SEO elements.
   - [SurferSEO](https://surferseo.com) - [Review](https://marketingtoolslist.com/surfer-seo) - On-page SEO tool for optimizing content based on top-performing pages.
   - [Clearscope](https://www.clearscope.io) - [Review](https://marketingtoolslist.com/clearscope) - Content optimization platform that helps improve content relevance and SEO.
