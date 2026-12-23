@@ -34,6 +34,7 @@ This list provided by **[Marketing Tools List](https://marketingtoolslist.com)**
   - [HubSpot Persona Builder](https://www.hubspot.com/make-my-persona) - [Review](https://marketingtoolslist.com/hubspot) - Free tool for creating detailed buyer personas.
   - [Xtensio](https://xtensio.com) - [Review](https://marketingtoolslist.com/xtensio) - Visual collaboration platform for creating and sharing living documents.
   - [Claritas](https://claritas.com) - [Review](https://marketingtoolslist.com/claritas) - Provides audience segmentation and insights to target consumers more accurately.
+  - [LeadFuze](https://www.leadfuze.com) - US B2B lead database with contact enrichment and intent data for building target lists.
 
 ### Campaign Planning
 
