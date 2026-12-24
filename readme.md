@@ -150,6 +150,7 @@ This list provided by **[Marketing Tools List](https://marketingtoolslist.com)**
   - [AdEspresso](https://adespresso.com) - Review - Tool to create, manage, and optimize Facebook and Instagram ad campaigns.
   - [Canva](https://www.canva.com) - Review - Design tool for creating visually engaging social media graphics and ad creatives.
   - [AdRoll](https://www.adroll.com) - Review - Platform for retargeting and prospecting across web, social, and email channels.
+  - [Eyepatch](https://eyepatchads.com) - Review - Free phone-first swipe file of static Meta ads from e-commerce brands, with saved ads and notes.
 
 ### Influencer Marketing
 
