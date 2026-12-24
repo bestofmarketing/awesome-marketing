@@ -207,6 +207,7 @@ This list provided by **[Marketing Tools List](https://marketingtoolslist.com)**
   - [GetResponse](https://www.getresponse.com) - Review - Email marketing software with powerful automation features, landing pages, and webinars.
   - [AWeber](https://www.aweber.com) - Review - Email marketing platform offering autoresponders, landing pages, and email automation.
   - [Django CRM](https://djangocrm.github.io/info) - [Review](https://djangocrm.github.io/info/features/overview) - Mailing CRM is an open-source platform for managing customer relationships, organizing sales activities, and sending targeted email campaigns.
+  - [HtmlDrag](https://htmldrag.com/tools/email-dark-mode) - Browser-based visual HTML and email editor with free, no-signup dark mode preview, Gmail 102 KB checker, CSS inliner, and 100+ web utilities.
 
 
 ### Email Automation
