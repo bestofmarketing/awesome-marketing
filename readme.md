@@ -106,6 +106,7 @@ This list provided by **[Marketing Tools List](https://marketingtoolslist.com)**
 
 ### Local SEO
 
+  - [Am I the Answer](https://amitheanswer.com) - Review - AI visibility audit for local businesses: checks whether ChatGPT, Perplexity, Google AI Overviews and Claude name your business, who they recommend instead, and what to fix. Freemium, with a free check.
   - [Yext](https://www.yext.com) - Review - Manages business listings and information across multiple directories to improve local SEO.
   - [BrightLocal](https://www.brightlocal.com) - Review - Local SEO platform for improving local search visibility and managing citations.
   - [Moz Local](https://moz.com/products/local) - Review - Tool to manage and improve your local business listings across the web.
