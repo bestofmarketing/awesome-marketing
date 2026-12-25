@@ -247,6 +247,7 @@ This list provided by **[Marketing Tools List](https://marketingtoolslist.com)**
   - [Marketo](https://www.marketo.com) - Review - Marketing automation software that offers lead management, email marketing, and analytics.
   - [Pardot](https://www.pardot.com) - Review - B2B marketing automation by Salesforce for managing email campaigns, nurturing leads, and more.
   - [HubSpot](https://www.hubspot.com) - Review - Comprehensive CRM platform with powerful marketing automation features.
+  - [LinkedCamp](https://www.linkedcamp.com) - LinkedIn and email outreach platform with multi-step campaign sequences, a unified inbox, lead management, and analytics.
   - [ActiveCampaign](https://www.activecampaign.com) - Review - Marketing automation platform with integrated email marketing, CRM, and messaging tools.
   - [Infusionsoft](https://keap.com/infusionsoft) - Review - All-in-one sales and marketing automation software for small businesses.
 
