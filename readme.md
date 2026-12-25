@@ -158,6 +158,7 @@ This list provided by **[Marketing Tools List](https://marketingtoolslist.com)**
   - [AspireIQ](https://www.aspireiq.com) - Review - Influencer marketing software to help brands connect with creators.
   - [Traackr](https://www.traackr.com) - Review - Data-driven influencer marketing platform for building relationships and managing campaigns.
   - [Grin](https://www.grin.co) - Review - Influencer marketing software that helps brands manage influencer relationships at scale.
+- [NeoUGC Free Video & Ad Tools](https://neougc.com/tools) - 9 zero-login browser-local marketing utilities (AI policy & C2PA checker, 9:16 TikTok/Reels safe-zone previewer, video duration calculator, SRT converter).
 
 ## Content Marketing
 
