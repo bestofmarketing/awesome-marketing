@@ -101,6 +101,7 @@ This list provided by **[Marketing Tools List](https://marketingtoolslist.com)**
   - [Ahrefs](https://ahrefs.com) - [Review](https://marketingtoolslist.com/ahrefs) - Toolset for backlink analysis, competitor research, and link-building strategies.
   - [BuzzStream](https://www.buzzstream.com) - [Review](https://marketingtoolslist.com/buzz-stream) - Outreach platform that helps with link building and managing relationships with influencers.
   - [Pitchbox](https://pitchbox.com) - [Review](https://marketingtoolslist.com/pitchbox) - Outreach and link building software that automates the process of connecting with influencers.
+  - [Link Building Cost Benchmark (2026)](https://github.com/millenio21/link-building-cost-benchmark-2026) - Open CC BY 4.0 aggregate CSV/JSON dataset of 27,392 listed guest post and niche edit prices by DR, organic traffic, quality grade, and niche.
   - [Majestic](https://majestic.com) - [Review](https://marketingtoolslist.com/%20majestic-seo) - Backlink analysis tool that provides comprehensive link intelligence data.
   - [Moz Link Explorer](https://moz.com/link-explorer) - [Review](https://marketingtoolslist.com/moz) - Tool for analyzing backlinks, finding link-building opportunities, and tracking your site's link profile.
 
