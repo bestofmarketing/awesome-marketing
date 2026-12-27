@@ -158,6 +158,7 @@ This list provided by **[Marketing Tools List](https://marketingtoolslist.com)**
   - [AspireIQ](https://www.aspireiq.com) - Review - Influencer marketing software to help brands connect with creators.
   - [Traackr](https://www.traackr.com) - Review - Data-driven influencer marketing platform for building relationships and managing campaigns.
   - [Grin](https://www.grin.co) - Review - Influencer marketing software that helps brands manage influencer relationships at scale.
+  - [Sponsor4Me](https://sponsor4me.app) - Review - AI-powered influencer and social account analytics platform for Instagram, TikTok, and YouTube.
 
 ## Content Marketing
 
