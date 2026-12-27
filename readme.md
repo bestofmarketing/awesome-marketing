@@ -207,13 +207,14 @@ This list provided by **[Marketing Tools List](https://marketingtoolslist.com)**
   - [GetResponse](https://www.getresponse.com) - Review - Email marketing software with powerful automation features, landing pages, and webinars.
   - [AWeber](https://www.aweber.com) - Review - Email marketing platform offering autoresponders, landing pages, and email automation.
   - [Django CRM](https://djangocrm.github.io/info) - [Review](https://djangocrm.github.io/info/features/overview) - Mailing CRM is an open-source platform for managing customer relationships, organizing sales activities, and sending targeted email campaigns.
+  - [Email Marketing Pricing Data](https://github.com/saasstackreview/email-marketing-pricing-data) - Open, CC BY 4.0 pricing dataset: 114 rows across 16 email marketing tools, with official-page check dates.
 
 
 ### Email Automation
 
   - [HubSpot](https://www.hubspot.com) - Review - All-in-one CRM platform with robust email marketing and automation tools.
   - [Klaviyo](https://www.klaviyo.com) - Review - Email and SMS marketing automation platform tailored for eCommerce businesses.
-  - [SendinBlue](https://www.sendinblue.com) - Review - Email marketing and automation software that includes SMS marketing and chat features.
+  - [Brevo (formerly SendinBlue)](https://www.brevo.com) - Review - Email marketing and automation software that includes SMS marketing and chat features.
   - [Touchlead](https://touchlead.app) - Review - Marketing software with workflow automation, supporting email campaigns, social media scheduling and more.
   - [Autopilot](https://autopilothq.com) - Review - Visual marketing automation software for creating personalized customer journeys.
   - [Drip](https://www.drip.com) - Review - ECRM platform designed for building personalized email campaigns to engage customers.
