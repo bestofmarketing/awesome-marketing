@@ -130,6 +130,7 @@ This list provided by **[Marketing Tools List](https://marketingtoolslist.com)**
   - [SpyFu](https://www.spyfu.com) - [Review](https://marketingtoolslist.com/spyfu) - SEO and PPC competitor research tool for discovering every keyword a competitor has bought on Google Ads.
   - [SimilarWeb](https://www.similarweb.com) - [Review](https://marketingtoolslist.com/similarweb) - Web analytics platform providing insights on website traffic, ranking, and more.
   - [OnRanko](https://onranko.com/) - [Review](https://onranko.com/premium?agent=advanced-seo-strategy-generator) Harness AI-driven agents to supercharge your SEO, boost rankings, and maximize visibility.
+  - [RecoverTraffic](https://recovertraffic.com) - Content decay monitor for Google Search Console that flags pages losing clicks and measures recovery after a refresh.
 
 
 ## Social Media Marketing
