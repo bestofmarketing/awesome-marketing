@@ -108,6 +108,7 @@ This list provided by **[Marketing Tools List](https://marketingtoolslist.com)**
 
   - [Yext](https://www.yext.com) - Review - Manages business listings and information across multiple directories to improve local SEO.
   - [BrightLocal](https://www.brightlocal.com) - Review - Local SEO platform for improving local search visibility and managing citations.
+  - [DentalGEO](https://dentalgeo.si/tools) - Review - Free zero-login local AI search visibility toolkit (JSON-LD schema, llms.txt, AI crawler robots.txt checker, and 5-prompt tester) backed by an open CC-BY-4.0 benchmark dataset.
   - [Moz Local](https://moz.com/products/local) - Review - Tool to manage and improve your local business listings across the web.
   - [Whitespark](https://whitespark.ca) - Review - Tools and services to help businesses rank better in local search results.
   - [Synup](https://synup.com) - Review - Comprehensive local marketing platform for managing business listings, reviews, and SEO.
