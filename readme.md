@@ -143,6 +143,8 @@ This list provided by **[Marketing Tools List](https://marketingtoolslist.com)**
   - [SocialBee](https://socialbee.io) - Review - Social media management platform that allows for content scheduling, recycling, and curation.
   - [ReplyZen](https://www.replyzen.ai) - Review - AI tool that automates social media comment management for Facebook and Instagram, auto replying and moderating comments.
 
+- [Rookzo](https://rookzo.com) - SEO, social and ads in your AI client via MCP, with owner approval for actions. Free.
+
 ### Social Media Advertising
 
   - [Facebook Ads Manager](https://www.facebook.com/business/tools/ads-manager) - Review - Tool for creating, managing, and analyzing ads on Facebook and Instagram.
