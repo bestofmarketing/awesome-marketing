@@ -90,7 +90,8 @@ This list provided by **[Marketing Tools List](https://marketingtoolslist.com)**
 
 ### Technical SEO
 
-  - [Screaming Frog](https://www.screamingfrog.co.uk/seo-spider/) - [Review](https://marketingtoolslist.com/screaming-frog-seo-spider) - Website crawler that helps improve onsite SEO by analyzing website elements.
+  - [Broken Link Checker & SEO Site Audit](https://apify.com/lings.york/site-audit-broken-links-metadata-sitemap) - No-code Apify Actor that audits a website you own or are authorized to check for broken links, page metadata, and sitemap issues. Paid, $0.002 per page successfully audited + $0.00005 actor start; duplicate, failed, and robots-disallowed pages are not charged.
+- [Screaming Frog](https://www.screamingfrog.co.uk/seo-spider/) - [Review](https://marketingtoolslist.com/screaming-frog-seo-spider) - Website crawler that helps improve onsite SEO by analyzing website elements.
   - [DeepCrawl](https://www.deepcrawl.com) - [Review](https://marketingtoolslist.com/lumar-formerly-deepcrawl) - Cloud-based SEO tool for website audits and technical SEO analysis.
   - [Google PageSpeed Insights](https://developers.google.com/speed/pagespeed/insights/) - [Review](https://marketingtoolslist.com/google-pagespeed-insights) - Tool that analyzes a page’s content and provides suggestions for speeding up your site.
   - [GTmetrix](https://gtmetrix.com) - [Review](https://marketingtoolslist.com/gtmetrix) - Performance analysis tool that provides insights into how well your site loads and helps identify where improvements can be made.
