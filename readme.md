@@ -353,6 +353,7 @@ This list provided by **[Marketing Tools List](https://marketingtoolslist.com)**
 
 ### Programmatic Advertising
 
+  - [AdFirefly](https://adfirefly.com) - Review - Independent programmatic SSP and self-serve direct ad network for websites and HTML5 games with a flat 80/20 publisher revenue split, OpenRTB 2.6, Prebid.js, and free adtech calculators.
   - [The Trade Desk](https://www.thetradedesk.com) - Review - Demand-side platform (DSP) that allows advertisers to buy digital ads programmatically across various channels.
   - [MediaMath](https://www.mediamath.com) - Review - DSP platform for managing, optimizing, and analyzing digital ad campaigns in real-time.
   - [Amazon Advertising](https://advertising.amazon.com) - Review - Advertising platform that allows brands to run targeted ads on Amazon's properties.
