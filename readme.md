@@ -153,6 +153,7 @@ This list provided by **[Marketing Tools List](https://marketingtoolslist.com)**
 
 ### Influencer Marketing
 
+  - [AHANG GTM Benchmark & ROI Estimator](https://ahang.ai/en/brand/roi-calculator) - Free interactive GTM planning tool grounded in 65 publicly archived Chinese-speaking X AI campaigns (with P25/P50/P75 reach bands and raw JSON dataset).
   - [BuzzSumo](https://buzzsumo.com) - Review - Tool to find influencers in your niche by analyzing the most shared content.
   - [Upfluence](https://www.upfluence.com) - Review - Influencer marketing platform for discovering and managing influencer campaigns.
   - [AspireIQ](https://www.aspireiq.com) - Review - Influencer marketing software to help brands connect with creators.
