@@ -375,6 +375,10 @@ This list provided by **[Marketing Tools List](https://marketingtoolslist.com)**
   - [TripleLift](https://www.triplelift.com) - Review - Native advertising platform that seamlessly integrates ads into content environments.
   - [AdYouLike](https://www.adyoulike.com) - Review - Native advertising solution that delivers in-feed ads that match the look and feel of editorial content.
 
+### QR Codes & Offline Marketing
+
+  - [Keepsake QR](https://keepsake.goodlittle.app) - Dynamic QR codes for printed menus, signs and cards: change the destination after printing and see daily scan counts. Free 1 dynamic code with no time limit; one-time plans $19 (5 codes), $49 (25), $149 (150). No subscription.
+
 ## Market Research and Competitor Analysis
 
 ### Market Research Tools
