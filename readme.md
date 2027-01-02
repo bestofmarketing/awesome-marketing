@@ -275,6 +275,7 @@ This list provided by **[Marketing Tools List](https://marketingtoolslist.com)**
   - [WordStream](https://www.wordstream.com) - Review - PPC software for managing and optimizing Google Ads and Bing Ads campaigns.
   - [Marin Software](https://www.marinsoftware.com) - Review - Cross-channel advertising platform for managing SEM campaigns across search, social, and display.
   - [SEMrush](https://www.semrush.com) - Review - All-in-one marketing toolkit with PPC management features, including keyword research and competitive analysis.
+  - [Synter](https://synterai.com/mcp) - Open-source (MIT) Universal Ads MCP server connecting AI coding agents to 30+ ad platforms for $0 own-account PPC reporting, conversion tracking audits, and approval-gated campaign management.
 
 ### Display Advertising
 
