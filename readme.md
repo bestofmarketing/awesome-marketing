@@ -351,6 +351,8 @@ This list provided by **[Marketing Tools List](https://marketingtoolslist.com)**
 
 ## Advertising and Media Buying
 
+  - [Free ROAS Calculator](https://advideobench.pages.dev/roas-calculator) - Review - Calculates the return on ad spend needed to break even after refunds and fees.
+
 ### Programmatic Advertising
 
   - [The Trade Desk](https://www.thetradedesk.com) - Review - Demand-side platform (DSP) that allows advertisers to buy digital ads programmatically across various channels.
