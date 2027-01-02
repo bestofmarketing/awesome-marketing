@@ -150,6 +150,7 @@ This list provided by **[Marketing Tools List](https://marketingtoolslist.com)**
   - [AdEspresso](https://adespresso.com) - Review - Tool to create, manage, and optimize Facebook and Instagram ad campaigns.
   - [Canva](https://www.canva.com) - Review - Design tool for creating visually engaging social media graphics and ad creatives.
   - [AdRoll](https://www.adroll.com) - Review - Platform for retargeting and prospecting across web, social, and email channels.
+  - [SponsorRadar](https://www.sponsorradar.io) - Podcast and newsletter sponsorship intelligence directory with 5,000+ indexed shows, active sponsor renewal tracking, and CPM rate benchmarks.
 
 ### Influencer Marketing
 
